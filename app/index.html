@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Movie Saver · Converter</title>
+  <meta name="description" content="Convert home-video DVDs to MP4 files in your browser. No install, no upload: the video never leaves your computer." />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<div class="window">
+
+  <header class="titlebar">
+    <a class="title" href="/">Home Movie Saver</a>
+    <div class="controls" aria-hidden="true">
+      <span class="ctl min"></span><span class="ctl max"></span><span class="ctl close"></span>
+    </div>
+  </header>
+
+  <!-- SELECT -->
+  <section class="screen on" id="screen-select">
+    <div class="groups">
+      <div class="group-label">Source</div>
+      <div class="card">
+        <div class="dvd-tile small"><div class="disc"></div></div>
+        <div class="card-text">
+          <div class="card-title" id="sourceTitle">No disc selected</div>
+          <div class="card-sub" id="sourceSub">Choose the VIDEO_TS folder on your DVD</div>
+        </div>
+        <label class="choose">
+          <input type="file" id="pick-folder" webkitdirectory directory multiple hidden />Choose…
+        </label>
+      </div>
+      <div class="links">
+        <label class="link"><input type="file" id="pick-files" accept=".vob,.VOB,.vro,.VRO" multiple hidden />Choose video files instead</label>
+        <button class="link" id="try-sample" type="button">No disc handy? Try a sample disc</button>
+        <a class="link" href="/download/Sample-Home-Video-Disc.iso" download>Download a sample disc image (ISO)</a>
+      </div>
+
+      <div id="recordings" class="hidden">
+        <div class="group-label spaced">Recordings</div>
+        <div class="list" id="title-list"></div>
+        <div class="group-label spaced">Options</div>
+        <label class="card toggle-card">
+          <div class="card-text">
+            <div class="card-title">Smooth interlacing lines</div>
+            <div class="card-sub">Recommended for camcorder footage</div>
+          </div>
+          <input type="checkbox" id="deinterlace" class="switch" checked />
+        </label>
+      </div>
+    </div>
+    <div class="grow"></div>
+    <div class="actions">
+      <button class="primary" id="startBtn" type="button" disabled>Start</button>
+      <div class="fine">Home recordings only: camcorder discs, event DVDs and discs you burned yourself. Copy-protected discs, such as commercial movies, are detected and refused. Your video never leaves this computer.</div>
+    </div>
+  </section>
+
+  <!-- LOADING -->
+  <section class="screen" id="screen-loading">
+    <div class="loading-body">
+      <div class="dvd-tile big"><div class="disc spinning"></div></div>
+      <div class="line"><div class="line-fill" id="lineFill"></div></div>
+      <div class="loading-text">
+        <div class="loading-title" id="loadingTitle">Preparing…</div>
+        <div class="loading-sub" id="loadingSub"></div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="secondary danger" id="cancelBtn" type="button">Cancel</button>
+    </div>
+  </section>
+
+  <!-- ALL DONE -->
+  <section class="screen" id="screen-done">
+    <div class="done-body">
+      <div class="emoji" role="img" aria-label="Partying face">🥳</div>
+      <div class="done-text">
+        <div class="big-title">All Done</div>
+        <div class="sub" id="doneSub"></div>
+      </div>
+      <div class="results" id="results"></div>
+    </div>
+    <div class="actions">
+      <button class="secondary" id="againBtn" type="button">Save Another Disc</button>
+    </div>
+  </section>
+
+  <!-- ERROR -->
+  <section class="screen" id="screen-error">
+    <div class="done-body">
+      <div class="emoji" role="img" aria-label="Disappointed face">😞</div>
+      <div class="done-text">
+        <div class="mid-title">Something Went Wrong</div>
+        <div class="sub" id="errorSub"></div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="primary" id="retryBtn" type="button">Try Again</button>
+      <button class="secondary" id="errorMenuBtn" type="button">Start Over</button>
+    </div>
+  </section>
+</div>
+
+
+<footer>Home Movie Saver · Built with FFmpeg via ffmpeg.wasm · ISM 4421 Final Project, Florida Atlantic University</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

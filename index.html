@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Movie Saver · Save your home-video DVDs as MP4</title>
+  <meta name="description" content="Turn home-video DVDs into MP4 files in your browser. Free, no install, and your video never leaves your computer." />
+  <link rel="stylesheet" href="/src/landing.css" />
+</head>
+<body>
+<div class="window">
+  <header class="titlebar">
+    <div class="title">Home Movie Saver</div>
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="controls" aria-hidden="true"><span class="ctl min"></span><span class="ctl max"></span><span class="ctl close"></span></div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-disc"><div class="disc"></div></div>
+    <h1>Save your home-video DVDs as MP4 files.</h1>
+    <p class="lede">Birthday parties, recitals, first steps. Home Movie Saver turns the recordings on your DVDs into MP4 files you can watch on your phone, share with family and back up to the cloud. It runs in your browser, and your video never leaves your computer.</p>
+    <div class="cta">
+      <a class="primary" href="/app/">Open the Free Converter</a>
+      <a class="secondary" href="#pricing">Get Premium for Windows</a>
+    </div>
+  </section>
+
+  <section class="block" id="pitch">
+    <div class="group-label">Watch</div>
+    <div class="video-frame">
+      <iframe id="pitchFrame" class="hidden" title="Home Movie Saver pitch" allowfullscreen></iframe>
+      <div class="video-placeholder" id="pitchPlaceholder">
+        <div class="play" aria-hidden="true"></div>
+        <div>Pitch video coming soon</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="group-label">How it works</div>
+    <div class="steps">
+      <div class="card step"><div class="step-num">1</div><div class="card-title">Insert your disc</div><div class="card-sub">Choose the disc's VIDEO_TS folder, or the video files on it.</div></div>
+      <div class="card step"><div class="step-num">2</div><div class="card-title">Pick recordings</div><div class="card-sub">Every recording on the disc is listed. Keep the ones you want.</div></div>
+      <div class="card step"><div class="step-num">3</div><div class="card-title">Download MP4s</div><div class="card-sub">Watch, share and back up. Works on any phone, TV or cloud service.</div></div>
+    </div>
+    <div class="facts">
+      <div><strong>Private</strong><span>Nothing is uploaded. The conversion happens on your own computer.</span></div>
+      <div><strong>No install</strong><span>Open the page in Chrome, Edge, Firefox or Safari on a computer with a DVD drive.</span></div>
+      <div><strong>No mailing discs</strong><span>Your discs stay with you, and you get your files in minutes, not weeks.</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing">
+    <div class="group-label">Pricing</div>
+    <div class="plans">
+      <div class="card plan">
+        <div class="plan-name">Free</div>
+        <div class="price">$0</div>
+        <div class="card-sub">Web converter</div>
+        <ul>
+          <li>Convert home-video DVDs to MP4</li>
+          <li>Runs in your browser, nothing to install</li>
+          <li>Video never leaves your computer</li>
+          <li>Windows, Mac and Chromebook</li>
+        </ul>
+        <a class="secondary" href="/app/">Open the Converter</a>
+      </div>
+      <div class="card plan premium">
+        <div class="badge">Premium</div>
+        <div class="plan-name">Premium for Windows</div>
+        <div class="price">$19.99 <span>one-time</span></div>
+        <div class="card-sub">Desktop app</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Full disc copy as an ISO file, menus and extras included</li>
+          <li>Shrink any video to share on Discord and in messages</li>
+          <li>Works offline, no browser limits on long recordings</li>
+        </ul>
+        <a class="primary" href="https://github.com/r2rovargascr-code/home-movie-saver-desktop/releases/latest/download/Home-Movie-Saver-Windows.zip">Download for Windows</a>
+        <div class="fine">Windows 10 or 11 · 163 MB zip. Download is free during the class demo; checkout is not active yet. Windows may show an "unrecognised app" notice: choose More info, then Run anyway.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="sample">
+    <div class="group-label">No DVD drive handy?</div>
+    <div class="card sample-card">
+      <div class="dvd-tile small"><div class="disc"></div></div>
+      <div class="card-text">
+        <div class="card-title">Sample home-video disc</div>
+        <div class="card-sub wrap">A 20-second test DVD saved as a disc image (ISO, 9 MB). Double-click it on Windows 10/11 or a Mac and it opens like a real disc in a DVD drive. Then use it with the free converter or Premium.</div>
+      </div>
+      <a class="choose" href="/download/Sample-Home-Video-Disc.iso" download>Download</a>
+    </div>
+  </section>
+
+  <section class="block" id="protection">
+    <div class="card notice">
+      <div class="card-text">
+        <div class="card-title">Home recordings only</div>
+        <div class="card-sub wrap">Home Movie Saver works with DVDs that have no copy protection: camcorder discs, event DVDs and discs you burned yourself. Commercial movies are copy-protected. If you insert one, Home Movie Saver detects the protection and stops with a message instead of copying it.</div>
+      </div>
+    </div>
+  </section>
+</div>
+<footer>Home Movie Saver · Built with FFmpeg · ISM 4421 Final Project, Florida Atlantic University</footer>
+<script type="module" src="/src/landing.js"></script>
+</body>
+</html>
