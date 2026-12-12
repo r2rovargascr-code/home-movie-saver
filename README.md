@@ -1,4 +1,4 @@
-# Home Movie Saver
+# Rewind
 
 Turn home-video DVDs into MP4 files in the browser. No install, no upload: the conversion runs on the user's own computer with FFmpeg compiled to WebAssembly (ffmpeg.wasm).
 

@@ -118,7 +118,7 @@ function updateStart() {
   $('startBtn').textContent = n > 1 ? `Save ${n} Recordings as MP4` : 'Save as MP4';
 }
 
-const PROTECTED_MSG = 'This disc is copy-protected, so it cannot be converted. Home Movie Saver only works with home recordings that have no copy protection, such as camcorder discs and DVDs you burned yourself.';
+const PROTECTED_MSG = 'This disc is copy-protected, so it cannot be converted. Rewind only works with home recordings that have no copy protection, such as camcorder discs and DVDs you burned yourself.';
 
 // DVD video is stored in 2048-byte packs. On copy-protected (CSS) discs, the
 // PES header in each pack has its "scrambling control" bits set. Home
@@ -147,7 +147,7 @@ async function checkNotProtected(files) {
       try {
         buf = new Uint8Array(await file.slice(start, Math.min(file.size, start + SAMPLE)).arrayBuffer());
       } catch (e) {
-        throw new Error('The disc could not be read. It may be copy-protected, scratched or dirty. Home Movie Saver only works with home recordings that have no copy protection.');
+        throw new Error('The disc could not be read. It may be copy-protected, scratched or dirty. Rewind only works with home recordings that have no copy protection.');
       }
       for (let off = 0; off + 2048 <= buf.length; off += 2048) {
         if (packIsScrambled(buf, off)) throw new Error(PROTECTED_MSG);
